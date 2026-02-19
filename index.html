@@ -3,41 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Farlands Kit PVP | Official Store</title>
+    <title>Overlord PVP | Soul Store</title>
     
-    <!-- Google Fonts: Press Start 2P for Minecraft feel, Inter for readability -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <!-- Google Fonts: Press Start 2P & Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <style>
-        /* --- CSS STYLES --- */
         :root {
-            --primary: #8e44ad; /* Farlands Purple */
-            --primary-light: #a55eea;
-            --accent: #00d4ff;
-            --bg-dark: #0a0a0c;
-            --bg-card: #16161a;
+            --primary: #ff1e1e; 
+            --primary-dark: #8b0000;
+            --soul-blue: #00d4ff; /* Glow for souls */
+            --bg-dark: #0a0505;
+            --bg-card: #150a0a;
             --text-main: #ffffff;
-            --text-dim: #a0a0a0;
-            --success: #2ecc71;
+            --text-dim: #b5b5b5;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Montserrat', sans-serif;
             background-color: var(--bg-dark);
             color: var(--text-main);
             line-height: 1.6;
-            overflow-x: hidden;
+            scroll-behavior: smooth;
         }
 
-        /* Hero / Header Section with CSS Gradient (No Images) */
+        /* Hero / Header Section */
         header {
             height: 70vh;
             display: flex;
@@ -45,53 +38,35 @@
             justify-content: center;
             align-items: center;
             text-align: center;
-            padding: 0 20px;
-            /* Radial gradient creates a 'Void' atmospheric effect */
-            background: radial-gradient(circle at center, #2c003e 0%, #0a0a0c 70%);
-            border-bottom: 3px solid var(--primary);
+            background: radial-gradient(circle at center, #4b0000 0%, #0a0505 80%);
+            border-bottom: 4px solid var(--primary);
         }
 
         .mc-title {
             font-family: 'Press Start 2P', cursive;
-            font-size: clamp(1.5rem, 5vw, 3.5rem);
+            font-size: clamp(1.4rem, 5vw, 3rem);
             color: #fff;
-            text-shadow: 4px 4px 0px var(--primary);
+            text-shadow: 5px 5px 0px var(--primary-dark);
             margin-bottom: 20px;
             text-transform: uppercase;
         }
 
-        .subtitle {
-            font-size: 1.2rem;
-            color: var(--text-dim);
-            max-width: 600px;
-            margin-bottom: 30px;
-        }
-
-        /* IP Copy Box */
         .ip-box {
-            background: rgba(255, 255, 255, 0.05);
-            padding: 15px 25px;
-            border: 2px dashed var(--primary);
-            border-radius: 8px;
+            background: rgba(255, 30, 30, 0.1);
+            padding: 15px 30px;
+            border: 2px solid var(--primary);
+            border-radius: 4px;
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: 0.3s;
             display: flex;
             align-items: center;
             gap: 15px;
         }
+        .ip-box:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(255, 30, 30, 0.4); }
 
-        .ip-box:hover {
-            background: rgba(142, 68, 173, 0.2);
-            transform: translateY(-3px);
-            border-style: solid;
-        }
-
-        .ip-text { font-family: 'Press Start 2P', cursive; font-size: 0.8rem; color: var(--primary-light); }
-        .ip-hint { font-size: 0.7rem; text-transform: uppercase; font-weight: bold; opacity: 0.6; }
-
-        /* Navbar */
+        /* Navigation */
         nav {
-            background: rgba(10, 10, 12, 0.9);
+            background: rgba(10, 5, 5, 0.95);
             height: 70px;
             display: flex;
             justify-content: space-between;
@@ -100,277 +75,246 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 1px solid #222;
+            border-bottom: 1px solid #331111;
         }
-
-        .logo { font-family: 'Press Start 2P', cursive; font-size: 0.9rem; color: var(--primary); }
-        
         nav ul { display: flex; list-style: none; }
         nav ul li { margin-left: 25px; }
-        nav ul li a { 
-            text-decoration: none; 
-            color: #fff; 
-            font-weight: bold; 
-            font-size: 0.8rem; 
-            text-transform: uppercase;
-            transition: 0.3s;
-        }
-        nav ul li a:hover { color: var(--primary-light); }
+        nav ul li a { text-decoration: none; color: #fff; font-weight: 900; font-size: 0.8rem; text-transform: uppercase; }
+        nav ul li a:hover { color: var(--primary); }
 
-        /* Store Section */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
+        /* Store Sections */
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+        .section-header { text-align: center; margin-bottom: 50px; }
+        .section-header h2 { font-family: 'Press Start 2P', cursive; font-size: 1.5rem; margin-bottom: 10px; }
+        .section-header p { color: var(--primary); font-weight: bold; text-transform: uppercase; font-size: 0.9rem; }
 
-        .section-header {
-            text-align: center;
-            margin-bottom: 50px;
-        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 80px; }
 
-        .section-header h2 {
-            font-family: 'Press Start 2P', cursive;
-            font-size: 1.5rem;
-            margin-bottom: 10px;
-            color: var(--primary-light);
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin-bottom: 80px;
-        }
-
-        /* Product Cards */
+        /* Card Styling */
         .card {
             background: var(--bg-card);
             padding: 30px;
-            border-radius: 12px;
-            border: 1px solid #222;
+            border: 1px solid #331111;
             transition: 0.3s;
+            text-align: center;
             display: flex;
             flex-direction: column;
-            text-align: center;
+            position: relative;
         }
-
-        .card:hover {
-            border-color: var(--primary);
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-        }
-
-        .card i { font-size: 2.5rem; color: var(--primary-light); margin-bottom: 15px; }
-        .card h3 { font-size: 1.5rem; margin-bottom: 10px; }
-        .price { font-size: 2rem; font-weight: bold; margin-bottom: 20px; color: #fff; }
+        .card:hover { border-color: var(--primary); transform: translateY(-10px); }
         
-        .card ul { 
-            list-style: none; 
-            text-align: left; 
-            margin-bottom: 25px; 
-            font-size: 0.9rem;
-            flex-grow: 1;
+        /* Soul Bundle Specific Styling */
+        .card.soul-card { border-color: #222; }
+        .card.soul-card:hover { border-color: var(--soul-blue); }
+        .card.soul-card i { color: var(--soul-blue); font-size: 3rem; margin-bottom: 15px; }
+        
+        .card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 15px; }
+        .price { font-size: 2rem; font-weight: 900; margin-bottom: 20px; color: #fff; }
+        
+        .soul-cost {
+            font-size: 0.8rem;
+            color: var(--soul-blue);
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: -15px;
+            margin-bottom: 15px;
         }
 
-        .card ul li { margin-bottom: 8px; color: var(--text-dim); }
-        .card ul li::before { content: "✔"; color: var(--success); margin-right: 8px; }
+        .features { list-style: none; text-align: left; margin-bottom: 25px; flex-grow: 1; font-size: 0.85rem; }
+        .features li { margin-bottom: 8px; color: var(--text-dim); }
+        .features li i { font-size: 0.9rem; margin-right: 8px; color: var(--primary); }
 
         .btn {
             background: var(--primary);
             color: white;
-            text-decoration: none;
             padding: 12px;
-            border-radius: 6px;
-            font-weight: bold;
+            text-decoration: none;
+            font-weight: 900;
             text-transform: uppercase;
             font-size: 0.8rem;
             transition: 0.3s;
         }
+        .btn:hover { background: #fff; color: #000; }
+        
+        .btn-soul { background: var(--soul-blue); color: #000; }
+        .btn-soul:hover { background: #fff; color: #000; }
 
-        .btn:hover { background: var(--primary-light); }
+        footer { padding: 40px; text-align: center; background: #000; border-top: 2px solid var(--primary-dark); font-size: 0.8rem; color: #444; }
 
-        /* Footer */
-        footer {
-            padding: 40px;
-            text-align: center;
-            background: #050505;
-            border-top: 1px solid #222;
-            font-size: 0.8rem;
-            color: #555;
-        }
-
-        /* Notification Toast */
         #toast {
-            visibility: hidden;
-            background-color: var(--success);
-            color: #fff;
-            text-align: center;
-            padding: 16px;
-            position: fixed;
-            z-index: 2000;
-            left: 50%;
-            bottom: 30px;
-            transform: translateX(-50%);
-            border-radius: 5px;
-            font-weight: bold;
+            visibility: hidden; background: var(--primary); color: #fff; padding: 15px;
+            position: fixed; left: 50%; bottom: 30px; transform: translateX(-50%);
+            font-weight: 900; text-transform: uppercase; z-index: 2000;
         }
-
         #toast.show { visibility: visible; animation: fadein 0.5s, fadeout 0.5s 2.5s; }
-
         @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
         @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
-
-        @media (max-width: 768px) {
-            nav ul { display: none; }
-            header { height: 50vh; }
-        }
     </style>
 </head>
 <body>
 
-    <div id="toast">IP Copied! See you in the Farlands.</div>
+    <div id="toast">IP COPIED! PREPARE FOR BATTLE.</div>
 
     <nav>
-        <div class="logo">FARLANDS</div>
+        <div class="logo">OVERLORD PVP</div>
         <ul>
+            <li><a href="#souls">Souls</a></li>
             <li><a href="#ranks">Ranks</a></li>
             <li><a href="#kits">Kits</a></li>
-            <li><a href="https://discord.gg/invite">Discord</a></li>
+            <li><a href="#">Discord</a></li>
         </ul>
     </nav>
 
-    <header>
-        <h1 class="mc-title">Farlands Kit PVP</h1>
-        <p class="subtitle">Competitive combat at the edge of the world. Join 100+ daily players and dominate the arena.</p>
-        
-        <div class="ip-box" onclick="copyIP('play.farlandspvp.net')">
-            <span class="ip-text">play.farlandspvp.net</span>
-            <span class="ip-hint">Click to Copy</span>
+    <header id="home">
+        <h1 class="mc-title">OVERLORD PVP</h1>
+        <p style="text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px;">Harvest. Dominate. Reign.</p>
+        <div class="ip-box" onclick="copyIP('play.overlordpvp.net')">
+            <span style="font-family: 'Press Start 2P'; font-size: 0.8rem;">play.overlordpvp.net</span>
         </div>
     </header>
 
     <div class="container">
+
+        <!-- SOULS SECTION -->
+        <div class="section-header" id="souls">
+            <h2 style="color: var(--soul-blue);">SOUL BUNDLES</h2>
+            <p>Purchase souls to unlock Premium Kits in-game</p>
+        </div>
+
+        <div class="grid">
+            <div class="card soul-card">
+                <i class="fas fa-ghost"></i>
+                <h3>SMALL POUCH</h3>
+                <div class="price">500 Souls</div>
+                <div class="soul-cost" style="color: #fff;">$4.99</div>
+                <ul class="features">
+                    <li><i class="fas fa-bolt"></i> Instant Delivery</li>
+                    <li><i class="fas fa-bolt"></i> Buy 1 Basic Kit</li>
+                </ul>
+                <a href="#" class="btn btn-soul">Buy Souls</a>
+            </div>
+
+            <div class="card soul-card" style="border: 2px solid var(--soul-blue);">
+                <i class="fas fa-skull"></i>
+                <h3>SPIRIT JAR</h3>
+                <div class="price">1,500 Souls</div>
+                <div class="soul-cost" style="color: #fff;">$12.99</div>
+                <ul class="features">
+                    <li><i class="fas fa-bolt"></i> Bonus: 100 extra Souls</li>
+                    <li><i class="fas fa-bolt"></i> Buy 3 Basic Kits</li>
+                    <li><i class="fas fa-bolt"></i> Unlock 1 Elite Kit</li>
+                </ul>
+                <a href="#" class="btn btn-soul">Buy Souls</a>
+            </div>
+
+            <div class="card soul-card">
+                <i class="fas fa-fire-alt"></i>
+                <h3>OVERLORD'S ESSENCE</h3>
+                <div class="price">5,000 Souls</div>
+                <div class="soul-cost" style="color: #fff;">$34.99</div>
+                <ul class="features">
+                    <li><i class="fas fa-bolt"></i> Best Value</li>
+                    <li><i class="fas fa-bolt"></i> Unlock ALL Kits</li>
+                    <li><i class="fas fa-bolt"></i> Permanent Soul Badge</li>
+                </ul>
+                <a href="#" class="btn btn-soul">Buy Souls</a>
+            </div>
+        </div>
         
         <!-- RANKS SECTION -->
         <div class="section-header" id="ranks">
-            <h2>Player Ranks</h2>
-            <p>Stand out with global prefixes and perks</p>
+            <h2>BATTLE RANKS</h2>
+            <p>Monthly & Lifetime Status</p>
         </div>
 
         <div class="grid">
             <div class="card">
-                <i class="fas fa-shield-halved"></i>
-                <h3>Squire</h3>
-                <div class="price">$5.00</div>
-                <ul>
-                    <li>[Squire] Prefix</li>
-                    <li>Access to /nick</li>
-                    <li>1.2x Coin Multiplier</li>
-                    <li>Bronze Chat Color</li>
+                <i class="fas fa-shield-alt"></i>
+                <h3>WARRIOR</h3>
+                <div class="price">$9.99</div>
+                <ul class="features">
+                    <li><i class="fas fa-check"></i> Red [Warrior] Prefix</li>
+                    <li><i class="fas fa-check"></i> Access to /nick</li>
+                    <li><i class="fas fa-check"></i> 1.5x Soul Multiplier</li>
                 </ul>
-                <a href="#" class="btn">Add to Cart</a>
+                <a href="#" class="btn">View Rank</a>
             </div>
 
-            <div class="card" style="border-color: var(--primary); transform: scale(1.05); background: #1c1c24;">
-                <i class="fas fa-crown" style="color: #f1c40f;"></i>
-                <h3 style="color: #f1c40f;">Knight</h3>
-                <div class="price">$15.00</div>
-                <ul>
-                    <li>[Knight] Prefix</li>
-                    <li>Access to /fly in Hub</li>
-                    <li>2.0x Coin Multiplier</li>
-                    <li>Join full servers</li>
-                    <li>Priority Queue</li>
+            <div class="card" style="border: 2px solid var(--primary);">
+                <i class="fas fa-crown"></i>
+                <h3>OVERLORD</h3>
+                <div class="price">$49.99</div>
+                <ul class="features">
+                    <li><i class="fas fa-check"></i> Animated [OVERLORD] Tag</li>
+                    <li><i class="fas fa-check"></i> Fly in Hub & Arena</li>
+                    <li><i class="fas fa-check"></i> 3.0x Soul Multiplier</li>
+                    <li><i class="fas fa-check"></i> Priority Queue</li>
                 </ul>
-                <a href="#" class="btn" style="background: #f1c40f; color: #000;">Add to Cart</a>
-            </div>
-
-            <div class="card">
-                <i class="fas fa-gem"></i>
-                <h3>Legend</h3>
-                <div class="price">$35.00</div>
-                <ul>
-                    <li>[LEGEND] Animated Tag</li>
-                    <li>Access to all Basic Kits</li>
-                    <li>3.0x Coin Multiplier</li>
-                    <li>Create Player Clans</li>
-                    <li>Custom Death Messages</li>
-                </ul>
-                <a href="#" class="btn">Add to Cart</a>
+                <a href="#" class="btn">View Rank</a>
             </div>
         </div>
 
         <!-- KITS SECTION -->
         <div class="section-header" id="kits">
-            <h2>Combat Kits</h2>
-            <p>Permanent unlocks for your arsenal</p>
+            <h2>ELITE KITS</h2>
+            <p>Buy once with Cash or use Souls in-game</p>
         </div>
 
         <div class="grid">
             <div class="card">
-                <i class="fas fa-bow-arrow"></i>
-                <h3>Sniper Kit</h3>
-                <div class="price">$2.99</div>
-                <ul>
-                    <li>Power III Bow</li>
-                    <li>3x Ender Pearls</li>
-                    <li>Speed II Permanent</li>
+                <i class="fas fa-gavel"></i>
+                <h3>BERSERKER</h3>
+                <div class="price">$3.50</div>
+                <div class="soul-cost">OR 500 SOULS</div>
+                <ul class="features">
+                    <li>Sharpness IV Battleaxe</li>
+                    <li>Strength I on Kill</li>
+                    <li>Custom Blood Particles</li>
                 </ul>
-                <a href="#" class="btn">Unlock Kit</a>
+                <a href="#" class="btn">Buy with Cash</a>
             </div>
 
             <div class="card">
-                <i class="fas fa-bolt"></i>
-                <h3>Phantom Kit</h3>
-                <div class="price">$4.99</div>
-                <ul>
-                    <li>Invisibility on Kill (5s)</li>
-                    <li>Sharpness IV Sword</li>
-                    <li>Leap Ability (Cooldown)</li>
+                <i class="fas fa-crosshairs"></i>
+                <h3>PHANTOM</h3>
+                <div class="price">$5.00</div>
+                <div class="soul-cost">OR 1,000 SOULS</div>
+                <ul class="features">
+                    <li>Punch II Power III Bow</li>
+                    <li>Permanent Speed II</li>
+                    <li>Invisibility on Crouch</li>
                 </ul>
-                <a href="#" class="btn">Unlock Kit</a>
+                <a href="#" class="btn">Buy with Cash</a>
             </div>
 
             <div class="card">
-                <i class="fas fa-skull"></i>
-                <h3>Reaper Kit</h3>
-                <div class="price">$4.99</div>
-                <ul>
-                    <li>Life Steal on Hits</li>
-                    <li>Full Iron (Protection II)</li>
-                    <li>Blindness Splash Pots</li>
+                <i class="fas fa-dungeon"></i>
+                <h3>VANGUARD</h3>
+                <div class="price">$7.50</div>
+                <div class="soul-cost">OR 2,500 SOULS</div>
+                <ul class="features">
+                    <li>Full Diamond (Prot IV)</li>
+                    <li>Knockback Resistance</li>
+                    <li>Slow but Indestructible</li>
                 </ul>
-                <a href="#" class="btn">Unlock Kit</a>
+                <a href="#" class="btn">Buy with Cash</a>
             </div>
         </div>
 
     </div>
 
     <footer>
-        <p>&copy; 2023 Farlands Network. Not an official Minecraft product.</p>
-        <p>Not affiliated with Mojang AB or Microsoft.</p>
+        <p>&copy; 2024 OVERLORD PVP NETWORK. NOT AFFILIATED WITH MOJANG AB.</p>
     </footer>
 
-    <!-- JS SCRIPTS -->
     <script>
         function copyIP(ip) {
             navigator.clipboard.writeText(ip).then(() => {
-                const toast = document.getElementById("toast");
-                toast.className = "show";
-                setTimeout(function(){ toast.className = toast.className.replace("show", ""); }, 3000);
+                const t = document.getElementById("toast");
+                t.className = "show";
+                setTimeout(() => t.className = t.className.replace("show", ""), 3000);
             });
         }
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
     </script>
 </body>
 </html>
